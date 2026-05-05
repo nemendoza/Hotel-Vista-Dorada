@@ -1,0 +1,7 @@
+/*para definir con un nombre exactamente el estilo de la paleta de colores los hacemos con ":root" */
+
+:root{
+
+    --color-fondo: #0f1117;
+
+}
